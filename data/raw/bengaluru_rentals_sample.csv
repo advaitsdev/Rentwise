@@ -1,0 +1,124 @@
+listing_id,source,locality,monthly_rent,area_sqft,bedrooms,furnishing,deposit,property_type,listing_url,posted_date
+RW-BLR-0001,sample_synthetic,Whitefield,29500,1220.0,2,Semi Furnished,88000.0,Independent House,https://rentwise.local/listings/RW-BLR-0001,2026-11-15
+RW-BLR-0002,sample_synthetic,Whitefield,23000,1100.0,2,Semi Furnished,115000.0,Gated Community Flat,https://rentwise.local/listings/RW-BLR-0002,2026-11-05
+RW-BLR-0003,sample_synthetic,Whitefield,23000,1170.0,2,Semi-Furnished,115000.0,Gated Community Flat,https://rentwise.local/listings/RW-BLR-0003,2026-10-24
+RW-BLR-0004,sample_synthetic,Whitefield,39500,1540.0,3,Furnished,395000.0,Independent House,https://rentwise.local/listings/RW-BLR-0004,2026-11-13
+RW-BLR-0005,sample_synthetic,Whitefield,24000,1180.0,2,Unfurnished,,Apartment,https://rentwise.local/listings/RW-BLR-0005,2026-11-21
+RW-BLR-0006,sample_synthetic,Whitefield,26500,1020.0,2,Furnished,132000.0,Gated Community Flat,https://rentwise.local/listings/RW-BLR-0006,2026-10-22
+RW-BLR-0007,sample_synthetic,Whitefield,18500,550.0,1,Semi Furnished,92000.0,Independent House,https://rentwise.local/listings/RW-BLR-0007,2026-11-05
+RW-BLR-0008,sample_synthetic,Whitefield,30500,1000.0,2,Fully Furnished,152000.0,Apartment,https://rentwise.local/listings/RW-BLR-0008,2026-10-25
+RW-BLR-0009,sample_synthetic,Whitefield,26000,1200.0,2,Semi Furnished,156000.0,Apartment,https://rentwise.local/listings/RW-BLR-0009,2026-11-22
+RW-BLR-0010,sample_synthetic,Whitefield,27500,1030.0,2,Furnished,110000.0,Gated Community Flat,https://rentwise.local/listings/RW-BLR-0010,2026-10-07
+RW-BLR-0011,sample_synthetic,Whitefield,245000,840.0,2,Semi Furnished,150000.0,Independent House,https://rentwise.local/listings/RW-BLR-0011,2026-11-16
+RW-BLR-0012,sample_synthetic,Whitefield,21000,1050.0,2,Unfurnished,84000.0,Apartment,https://rentwise.local/listings/RW-BLR-0012,2026-10-08
+RW-BLR-0013,sample_synthetic,Indiranagar,67500,1380.0,3,Fully Furnished,270000.0,Apartment,https://rentwise.local/listings/RW-BLR-0013,2026-11-12
+RW-BLR-0014,sample_synthetic,Indiranagar,36500,1200.0,2,semi furnished,219000.0,Gated Community Flat,https://rentwise.local/listings/RW-BLR-0014,2026-10-09
+RW-BLR-0015,sample_synthetic,Indiranagar,30000,520.0,1,Fully Furnished,120000.0,Apartment,https://rentwise.local/listings/RW-BLR-0015,2026-11-25
+RW-BLR-0016,sample_synthetic,Indiranagar,24500,680.0,1,Semi-Furnished,122000.0,Gated Community Flat,https://rentwise.local/listings/RW-BLR-0016,2026-11-19
+RW-BLR-0017,sample_synthetic,Indiranagar,28000,900.0,2,unfurnished,224000.0,Apartment,https://rentwise.local/listings/RW-BLR-0017,2026-11-14
+RW-BLR-0018,sample_synthetic,Indiranagar,24500,590.0,1,Unfurnished,122000.0,Gated Community Flat,https://rentwise.local/listings/RW-BLR-0018,2026-10-20
+RW-BLR-0019,sample_synthetic,Indiranagar,19000,690.0,1,Semi-Furnished,95000.0,Gated Community Flat,https://rentwise.local/listings/RW-BLR-0019,2026-11-22
+RW-BLR-0020,sample_synthetic,Indiranagar,23000,630.0,1,Semi-Furnished,,Gated Community Flat,https://rentwise.local/listings/RW-BLR-0020,2026-11-09
+RW-BLR-0021,sample_synthetic,Indiranagar,44500,940.0,2,Fully Furnished,134000.0,Independent House,https://rentwise.local/listings/RW-BLR-0021,2026-10-05
+RW-BLR-0022,sample_synthetic,Indiranagar,31500,1330.0,2,Semi Furnished,126000.0,Apartment,https://rentwise.local/listings/RW-BLR-0022,2026-11-09
+RW-BLR-0023,sample_synthetic,Indiranagar,37000,1200.0,2,Semi-Furnished,370000.0,Independent House,https://rentwise.local/listings/RW-BLR-0023,2026-10-12
+RW-BLR-0024,sample_synthetic,Indiranagar,86500,2020.0,3,Fully Furnished,692000.0,Apartment,https://rentwise.local/listings/RW-BLR-0024,2026-11-05
+RW-BLR-0025,sample_synthetic,Koramangala,29500,970.0,2,Unfurnished,148000.0,Apartment,https://rentwise.local/listings/RW-BLR-0025,2026-10-08
+RW-BLR-0026,sample_synthetic,Koramangala,51500,1540.0,3,Fully Furnished,206000.0,Gated Community Flat,https://rentwise.local/listings/RW-BLR-0026,2026-11-18
+RW-BLR-0027,sample_synthetic,Koramangala,28000,770.0,1,fully furnished,112000.0,Independent House,https://rentwise.local/listings/RW-BLR-0027,2026-11-17
+RW-BLR-0028,sample_synthetic,Koramangala,34500,560.0,1,fully furnished,207000.0,Apartment,https://rentwise.local/listings/RW-BLR-0028,2026-11-13
+RW-BLR-0029,sample_synthetic,Koramangala,40500,1160.0,2,fully furnished,162000.0,Gated Community Flat,https://rentwise.local/listings/RW-BLR-0029,2026-11-27
+RW-BLR-0030,sample_synthetic,Koramangala,19500,510.0,1,semi furnished,156000.0,Studio,https://rentwise.local/listings/RW-BLR-0030,2026-10-02
+RW-BLR-0031,sample_synthetic,Koramangala,54000,1550.0,3,Semi Furnished,270000.0,Apartment,https://rentwise.local/listings/RW-BLR-0031,2026-10-21
+RW-BLR-0032,sample_synthetic,Koramangala,43500,1170.0,2,Semi Furnished,174000.0,Apartment,https://rentwise.local/listings/RW-BLR-0032,2026-11-26
+RW-BLR-0033,sample_synthetic,Koramangala,27000,770.0,1,fully furnished,108000.0,Independent House,https://rentwise.local/listings/RW-BLR-0033,2026-11-17
+RW-BLR-0034,sample_synthetic,Koramangala,23500,,1,Unfurnished,235000.0,Independent House,https://rentwise.local/listings/RW-BLR-0034,2026-10-14
+RW-BLR-0035,sample_synthetic,Koramangala,27500,740.0,1,fully furnished,165000.0,Gated Community Flat,https://rentwise.local/listings/RW-BLR-0035,2026-10-04
+RW-BLR-0036,sample_synthetic,Koramangala,31500,910.0,2,semi furnished,189000.0,Apartment,https://rentwise.local/listings/RW-BLR-0036,2026-10-20
+RW-BLR-0037,sample_synthetic,HSR Layout,20000,580.0,1,Semi Furnished,100000.0,Independent House,https://rentwise.local/listings/RW-BLR-0037,2026-10-18
+RW-BLR-0038,sample_synthetic,HSR Layout,18000,560.0,1,unfurnished,90000.0,Apartment,https://rentwise.local/listings/RW-BLR-0038,2026-11-18
+RW-BLR-0039,sample_synthetic,HSR Layout,31500,640.0,1,Fully Furnished,158000.0,Apartment,https://rentwise.local/listings/RW-BLR-0039,2026-11-26
+RW-BLR-0040,sample_synthetic,HSR Layout,29500,1010.0,2,Unfurnished,118000.0,Apartment,https://rentwise.local/listings/RW-BLR-0040,2026-10-23
+RW-BLR-0041,sample_synthetic,HSR Layout,15500,610.0,1,Unfurnished,124000.0,Gated Community Flat,https://rentwise.local/listings/RW-BLR-0041,2026-10-17
+RW-BLR-0042,sample_synthetic,HSR Layout,31500,1270.0,2,Semi-Furnished,252000.0,Apartment,https://rentwise.local/listings/RW-BLR-0042,2026-11-13
+RW-BLR-0043,sample_synthetic,HSR Layout,29500,520.0,1,fully furnished,118000.0,Gated Community Flat,https://rentwise.local/listings/RW-BLR-0043,2026-10-02
+RW-BLR-0044,sample_synthetic,HSR Layout,18000,770.0,1,semi furnished,72000.0,Gated Community Flat,https://rentwise.local/listings/RW-BLR-0044,2026-11-25
+RW-BLR-0045,sample_synthetic,HSR Layout,20000,610.0,1,fully furnished,60000.0,Gated Community Flat,https://rentwise.local/listings/RW-BLR-0045,2026-10-02
+RW-BLR-0046,sample_synthetic,HSR Layout,27000,660.0,1,fully furnished,135000.0,Gated Community Flat,https://rentwise.local/listings/RW-BLR-0046,2026-11-09
+RW-BLR-0047,sample_synthetic,HSR Layout,48000,1420.0,3,semi furnished,192000.0,Gated Community Flat,https://rentwise.local/listings/RW-BLR-0047,2026-10-07
+RW-BLR-0048,sample_synthetic,HSR Layout,33000,1160.0,2,fully furnished,165000.0,Gated Community Flat,https://rentwise.local/listings/RW-BLR-0048,2026-11-15
+RW-BLR-0049,sample_synthetic,Marathahalli,40000,1640.0,3,Fully Furnished,120000.0,Gated Community Flat,https://rentwise.local/listings/RW-BLR-0049,2026-11-23
+RW-BLR-0050,sample_synthetic,Marathahalli,30500,1480.0,3,unfurnished,183000.0,Independent House,https://rentwise.local/listings/RW-BLR-0050,2026-11-22
+RW-BLR-0051,sample_synthetic,Marathahalli,31000,1120.0,2,fully furnished,155000.0,Gated Community Flat,https://rentwise.local/listings/RW-BLR-0051,2026-11-11
+RW-BLR-0052,sample_synthetic,Marathahalli,11500,590.0,1,,58000.0,Independent House,https://rentwise.local/listings/RW-BLR-0052,2026-10-07
+RW-BLR-0053,sample_synthetic,Marathahalli,26000,1050.0,2,Furnished,156000.0,Apartment,https://rentwise.local/listings/RW-BLR-0053,2026-11-09
+RW-BLR-0054,sample_synthetic,Marathahalli,34500,1960.0,3,unfurnished,172000.0,Gated Community Flat,https://rentwise.local/listings/RW-BLR-0054,2026-10-23
+RW-BLR-0055,sample_synthetic,Marathahalli,33500,1510.0,3,Semi Furnished,134000.0,Apartment,https://rentwise.local/listings/RW-BLR-0055,2026-10-20
+RW-BLR-0056,sample_synthetic,Marathahalli,30000,1070.0,2,fully furnished,90000.0,Independent House,https://rentwise.local/listings/RW-BLR-0056,2026-11-20
+RW-BLR-0057,sample_synthetic,Marathahalli,32000,1570.0,3,Fully Furnished,192000.0,Independent House,https://rentwise.local/listings/RW-BLR-0057,2026-10-17
+RW-BLR-0058,sample_synthetic,Marathahalli,29000,1360.0,3,Unfurnished,145000.0,Apartment,https://rentwise.local/listings/RW-BLR-0058,2026-11-03
+RW-BLR-0059,sample_synthetic,Marathahalli,16500,720.0,1,semi furnished,82000.0,Gated Community Flat,https://rentwise.local/listings/RW-BLR-0059,2026-11-15
+RW-BLR-0060,sample_synthetic,Marathahalli,19500,1940.0,3,Unfurnished,156000.0,Gated Community Flat,https://rentwise.local/listings/RW-BLR-0060,2026-11-04
+RW-BLR-0061,sample_synthetic,Bellandur,24000,650.0,1,Fully Furnished,144000.0,Apartment,https://rentwise.local/listings/RW-BLR-0061,2026-11-19
+RW-BLR-0062,sample_synthetic,Bellandur,49500,1630.0,3,Furnished,248000.0,Independent House,https://rentwise.local/listings/RW-BLR-0062,2026-10-09
+RW-BLR-0063,sample_synthetic,Bellandur,19000,710.0,1,fully furnished,95000.0,Apartment,https://rentwise.local/listings/RW-BLR-0063,2026-10-20
+RW-BLR-0064,sample_synthetic,Bellandur,47000,1620.0,3,semi furnished,235000.0,Independent House,https://rentwise.local/listings/RW-BLR-0064,2026-10-27
+RW-BLR-0065,sample_synthetic,Bellandur,195000,1700.0,3,Semi Furnished,333000.0,Apartment,https://rentwise.local/listings/RW-BLR-0065,2026-10-04
+RW-BLR-0066,sample_synthetic,Bellandur,34500,1120.0,2,semi furnished,207000.0,Independent House,https://rentwise.local/listings/RW-BLR-0066,2026-11-08
+RW-BLR-0067,sample_synthetic,Bellandur,31000,1170.0,2,Semi-Furnished,186000.0,Independent House,https://rentwise.local/listings/RW-BLR-0067,2026-10-03
+RW-BLR-0068,sample_synthetic,Bellandur,39500,1480.0,3,unfurnished,158000.0,Independent House,https://rentwise.local/listings/RW-BLR-0068,2026-10-27
+RW-BLR-0069,sample_synthetic,Bellandur,30000,1220.0,2,Semi Furnished,90000.0,Apartment,https://rentwise.local/listings/RW-BLR-0069,2026-10-07
+RW-BLR-0070,sample_synthetic,Bellandur,31500,1230.0,2,fully furnished,189000.0,Gated Community Flat,https://rentwise.local/listings/RW-BLR-0070,2026-10-01
+RW-BLR-0071,sample_synthetic,Bellandur,18000,450.0,1,Fully Furnished,72000.0,Studio,https://rentwise.local/listings/RW-BLR-0071,2026-11-08
+RW-BLR-0072,sample_synthetic,Bellandur,19500,600.0,1,Semi Furnished,117000.0,Gated Community Flat,https://rentwise.local/listings/RW-BLR-0072,2026-11-23
+RW-BLR-0073,sample_synthetic,  whitefield ,12000,740.0,1,Semi-Furnished,96000.0,Apartment,https://rentwise.local/listings/RW-BLR-0073,2026-10-13
+RW-BLR-0074,sample_synthetic,Electronic City,23000,1040.0,2,Fully Furnished,230000.0,Apartment,https://rentwise.local/listings/RW-BLR-0074,2026-11-21
+RW-BLR-0075,sample_synthetic,Electronic City,13500,660.0,1,Fully Furnished,81000.0,Independent House,https://rentwise.local/listings/RW-BLR-0075,2026-10-12
+RW-BLR-0076,sample_synthetic,Electronic City,9500,530.0,1,Unfurnished,57000.0,Apartment,https://rentwise.local/listings/RW-BLR-0076,2026-11-07
+RW-BLR-0077,sample_synthetic,Electronic City,17500,1300.0,2,Semi-Furnished,88000.0,Apartment,https://rentwise.local/listings/RW-BLR-0077,2026-11-15
+RW-BLR-0078,sample_synthetic,Electronic City,18000,1160.0,2,Semi-Furnished,90000.0,Gated Community Flat,https://rentwise.local/listings/RW-BLR-0078,2026-10-25
+RW-BLR-0079,sample_synthetic,Electronic City,12500,630.0,1,unfurnished,62000.0,Apartment,https://rentwise.local/listings/RW-BLR-0079,2026-11-22
+RW-BLR-0080,sample_synthetic,Electronic City,12000,970.0,2,unfurnished,60000.0,Independent House,https://rentwise.local/listings/RW-BLR-0080,2026-10-17
+RW-BLR-0081,sample_synthetic,Electronic City,15500,790.0,1,Furnished,78000.0,Independent House,https://rentwise.local/listings/RW-BLR-0081,2026-11-10
+RW-BLR-0082,sample_synthetic,Electronic City,20000,1130.0,2,semi furnished,120000.0,Independent House,https://rentwise.local/listings/RW-BLR-0082,2026-11-10
+RW-BLR-0083,sample_synthetic,Electronic City,19000,1500.0,2,semi furnished,114000.0,Independent House,https://rentwise.local/listings/RW-BLR-0083,2026-11-16
+RW-BLR-0084,sample_synthetic,Electronic City,21000,1540.0,3,Unfurnished,105000.0,Independent House,https://rentwise.local/listings/RW-BLR-0084,2026-11-15
+RW-BLR-0085,sample_synthetic,Sarjapur Road,34000,1200.0,2,Fully Furnished,102000.0,Apartment,https://rentwise.local/listings/RW-BLR-0085,2026-10-03
+RW-BLR-0086,sample_synthetic,Sarjapur Road,19500,1240.0,2,Semi-Furnished,58000.0,Apartment,https://rentwise.local/listings/RW-BLR-0086,2026-11-12
+RW-BLR-0087,sample_synthetic,Sarjapur Road,35000,1780.0,3,Semi-Furnished,140000.0,Independent House,https://rentwise.local/listings/RW-BLR-0087,2026-10-14
+RW-BLR-0088,sample_synthetic,Sarjapur Road,41500,1680.0,3,Fully Furnished,249000.0,Gated Community Flat,https://rentwise.local/listings/RW-BLR-0088,2026-11-04
+RW-BLR-0089,sample_synthetic,Sarjapur Road,26500,1090.0,2,unfurnished,132000.0,Independent House,https://rentwise.local/listings/RW-BLR-0089,2026-10-13
+RW-BLR-0090,sample_synthetic,Sarjapur Road,15000,760.0,1,Semi-Furnished,90000.0,Gated Community Flat,https://rentwise.local/listings/RW-BLR-0090,2026-11-22
+RW-BLR-0091,sample_synthetic,Sarjapur Road,21000,580.0,1,semi furnished,126000.0,Independent House,https://rentwise.local/listings/RW-BLR-0091,2026-10-02
+RW-BLR-0092,sample_synthetic,Sarjapur Road,21500,960.0,2,unfurnished,64000.0,Apartment,https://rentwise.local/listings/RW-BLR-0092,2026-10-18
+RW-BLR-0093,sample_synthetic,Sarjapur Road,14000,720.0,1,fully furnished,42000.0,Independent House,https://rentwise.local/listings/RW-BLR-0093,2026-10-08
+RW-BLR-0094,sample_synthetic,Sarjapur Road,33000,1540.0,3,Unfurnished,198000.0,Independent House,https://rentwise.local/listings/RW-BLR-0094,2026-10-17
+RW-BLR-0095,sample_synthetic,Sarjapur Road,28000,1200.0,2,Semi Furnished,140000.0,Independent House,https://rentwise.local/listings/RW-BLR-0095,2026-11-15
+RW-BLR-0096,sample_synthetic,Sarjapur Road,40500,1510.0,3,Furnished,324000.0,Independent House,https://rentwise.local/listings/RW-BLR-0096,2026-10-11
+RW-BLR-0097,sample_synthetic,KR Puram,17500,960.0,2,Unfurnished,140000.0,Independent House,https://rentwise.local/listings/RW-BLR-0097,2026-11-17
+RW-BLR-0098,sample_synthetic,KR Puram,14500,680.0,1,Fully Furnished,116000.0,Independent House,https://rentwise.local/listings/RW-BLR-0098,2026-10-19
+RW-BLR-0099,sample_synthetic,KR Puram,23500,1090.0,2,fully furnished,141000.0,Independent House,https://rentwise.local/listings/RW-BLR-0099,2026-11-15
+RW-BLR-0100,sample_synthetic,KR Puram,24500,1860.0,3,Unfurnished,196000.0,Independent House,https://rentwise.local/listings/RW-BLR-0100,2026-11-14
+RW-BLR-0101,sample_synthetic,KR Puram,32000,1340.0,3,semi furnished,192000.0,Gated Community Flat,https://rentwise.local/listings/RW-BLR-0101,2026-10-22
+RW-BLR-0102,sample_synthetic,KR Puram,14000,1350.0,2,unfurnished,56000.0,Independent House,https://rentwise.local/listings/RW-BLR-0102,2026-11-23
+RW-BLR-0103,sample_synthetic,KR Puram,16500,850.0,2,Semi Furnished,99000.0,Independent House,https://rentwise.local/listings/RW-BLR-0103,2026-10-27
+RW-BLR-0104,sample_synthetic,KR Puram,27500,1190.0,3,Unfurnished,165000.0,Independent House,https://rentwise.local/listings/RW-BLR-0104,2026-10-18
+RW-BLR-0105,sample_synthetic,KR Puram,22000,1180.0,2,semi furnished,66000.0,Gated Community Flat,https://rentwise.local/listings/RW-BLR-0105,2026-10-02
+RW-BLR-0106,sample_synthetic,KR Puram,12000,640.0,1,Furnished,72000.0,Apartment,https://rentwise.local/listings/RW-BLR-0106,2026-11-01
+RW-BLR-0107,sample_synthetic,KR Puram,18500,1140.0,2,Semi-Furnished,111000.0,Gated Community Flat,https://rentwise.local/listings/RW-BLR-0107,2026-11-07
+RW-BLR-0108,sample_synthetic,KR Puram,12500,570.0,1,unfurnished,62000.0,Independent House,https://rentwise.local/listings/RW-BLR-0108,2026-11-19
+RW-BLR-0109,sample_synthetic,Hebbal,34000,730.0,2,Furnished,272000.0,Apartment,https://rentwise.local/listings/RW-BLR-0109,2026-10-25
+RW-BLR-0110,sample_synthetic,Hebbal,24500,1060.0,2,Semi-Furnished,98000.0,Independent House,https://rentwise.local/listings/RW-BLR-0110,2026-10-19
+RW-BLR-0111,sample_synthetic,Hebbal,32000,1210.0,2,Semi-Furnished,128000.0,Gated Community Flat,https://rentwise.local/listings/RW-BLR-0111,2026-10-21
+RW-BLR-0112,sample_synthetic,Hebbal,18500,470.0,1,Fully Furnished,148000.0,Studio,https://rentwise.local/listings/RW-BLR-0112,2026-10-16
+RW-BLR-0113,sample_synthetic,Hebbal,13500,760.0,1,Semi-Furnished,54000.0,Independent House,https://rentwise.local/listings/RW-BLR-0113,2026-10-01
+RW-BLR-0114,sample_synthetic,Hebbal,24000,1290.0,2,Semi-Furnished,240000.0,Gated Community Flat,https://rentwise.local/listings/RW-BLR-0114,2026-11-21
+RW-BLR-0115,sample_synthetic,Hebbal,12000,610.0,1,semi furnished,60000.0,Gated Community Flat,https://rentwise.local/listings/RW-BLR-0115,2026-10-25
+RW-BLR-0116,sample_synthetic,Hebbal,26000,1220.0,2,semi furnished,104000.0,Gated Community Flat,https://rentwise.local/listings/RW-BLR-0116,2026-10-07
+RW-BLR-0117,sample_synthetic,Hebbal,19000,830.0,1,Furnished,114000.0,Independent House,https://rentwise.local/listings/RW-BLR-0117,2026-11-22
+RW-BLR-0118,sample_synthetic,Hebbal,23000,1290.0,2,Semi-Furnished,138000.0,Gated Community Flat,https://rentwise.local/listings/RW-BLR-0118,2026-10-25
+RW-BLR-0119,sample_synthetic,Hebbal,17500,690.0,1,Unfurnished,105000.0,Apartment,https://rentwise.local/listings/RW-BLR-0119,2026-11-26
+RW-BLR-0120,sample_synthetic,Hebbal,17000,1250.0,2,semi furnished,68000.0,Apartment,https://rentwise.local/listings/RW-BLR-0120,2026-10-02
+RW-BLR-0003,sample_synthetic,Whitefield,23000,1170.0,2,Semi-Furnished,115000.0,Gated Community Flat,https://rentwise.local/listings/RW-BLR-0003,2026-10-24
+RW-BLR-0016,sample_synthetic,Indiranagar,24500,680.0,1,Semi-Furnished,122000.0,Gated Community Flat,https://rentwise.local/listings/RW-BLR-0016,2026-11-19
+RW-BLR-0041,sample_synthetic,HSR Layout,15500,610.0,1,Unfurnished,124000.0,Gated Community Flat,https://rentwise.local/listings/RW-BLR-0041,2026-10-17

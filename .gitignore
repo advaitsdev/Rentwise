@@ -1,0 +1,23 @@
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+data/rentwise.db
+data/processed/*.csv
+.DS_Store
+.env
+# Playwright diagnostic screenshots and inspection outputs
+/city_chip_*.png
+/magicbricks_*.png
+/magicbricks_listing_card_*.html
+/magicbricks_results_text.txt
+
+# Generated scraper outputs
+/magicbricks_*_listings.json
+/magicbricks_extracted_listings.json
+# Local database
+/data/*.db
+
+# Generated processed datasets
+/data/processed/*.csv
